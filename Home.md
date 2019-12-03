@@ -3,6 +3,7 @@ Welcome to the Graph-Creation-from-point-clouds wiki!
 # Overview
 
 In this repository I have included four function files which create graphs according to different rules. Each function takes a set of points (nodes) in a space of arbitrary dimensionality, and decides whether each pair of nodes is connected. The functions output the network in the form of an edgelist: each row is one edge [node i, node j, distance between].
+See *Compare_graph_creation_functions.m* for a script to create the figures below.
 
 
 # K nearest-neighbors Graph
