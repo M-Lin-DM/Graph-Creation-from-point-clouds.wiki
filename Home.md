@@ -11,7 +11,7 @@ Connect each node to its k nearest neighbors. [node i, node j, distance] is incl
 
 ![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/K_sweep.png)
 
-# Epsilon rule Graph
+# Epsilon ball Graph
 
 Connect each node to all others within a distance ε. This graph will be undirected. 
 ![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/epsilon_sweep.png)
