@@ -2,8 +2,7 @@ Welcome to the Graph-Creation-from-point-clouds wiki!
 
 # Overview
 
-In this repository I have included four function files which create graphs according to different rules. Each function takes a set of vectors (nodes) in a space of arbitrary dimensionality, and decides whether each pair of nodes is connected. The functions output the network in the form of an edgelist: each row is one edge [node i, node j, distance between].
-
+In this repository I have included four function files which create graphs according to different rules. Each function takes a set of points (nodes) in a space of arbitrary dimensionality, and decides whether each pair of nodes is connected. The functions output the network in the form of an edgelist: each row is one edge [node i, node j, distance between].
 
 
 # K nearest-neighbors Graph
@@ -14,7 +13,14 @@ Connect each node to its k nearest neighbors. [node i, node j, distance] is incl
 
 # Epsilon rule Graph
 
-Connect each node to all others within a distance epsilon.ε
+Connect each node to all others within a distance ε. This graph will be undirected. 
 ![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/epsilon_sweep.png)
+
+# Tau Rule Graph
+
+This graph decides whether each pair of nodes are connected according to the tau rule (see code). As of now I cant find the source where I learned about this.
 ![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/tau_Sweep.png)
+
+# Create 2D rectangular lattice graph
+This allows you to obtain the set of edges connecting points in a rectangular lattice.
 ![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/int_sweep_2Dlattice.png)
