@@ -1,0 +1,20 @@
+Welcome to the Graph-Creation-from-point-clouds wiki!
+
+# Overview
+
+In this repository I have included four function files which create graphs according to different rules. Each function takes a set of vectors (nodes) in a space of arbitrary dimensionality, and decides whether each pair of nodes is connected. The functions output the network in the form of an edgelist: each row is one edge [node i, node j, distance between].
+
+
+
+# K nearest-neighbors Graph
+
+Connect each node to its k nearest neighbors. [node i, node j, distance] is included in edgelist if j is a nearest neighbor of i (the reverse may or may not be true). This type of graph creation rule produces directed edges due to the asymmetry of KNN.
+
+![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/K_sweep.png)
+
+# Epsilon rule Graph
+
+Connect each node to all others within a distance epsilon.ε
+![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/epsilon_sweep.png)
+![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/tau_Sweep.png)
+![im](https://github.com/M-Lin-DM/Graph-Creation-from-point-clouds/blob/master/int_sweep_2Dlattice.png)
